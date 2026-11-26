@@ -148,3 +148,10 @@ nvm use stable
 
 pm2 start lancer.sh --name serveur
 pm2 monit
+
+pm2 install pm2-logrotate
+pm2 set pm2-logrotate:max_size 10M
+
+```.env
+DOMAINE = mon.domaine.ca
+```
