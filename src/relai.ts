@@ -11,6 +11,7 @@ import {
   circuitRelayServer,
   circuitRelayTransport,
 } from "@libp2p/circuit-relay-v2";
+import { Circuit } from "@multiformats/multiaddr-matcher";
 import { identify, identifyPush } from "@libp2p/identify";
 import { webSockets } from "@libp2p/websockets";
 import { webRTC, webRTCDirect } from "@libp2p/webrtc";
@@ -214,6 +215,6 @@ export const créerNœud = async ({
 };
 
 export const obtAdressesNœud = (nœud: Libp2p): string[] => {
-  return nœud.getMultiaddrs().map((ma) => ma.toString());
+  return nœud.getMultiaddrs().filter(ma=>!Circuit.matches(ma)).map((ma) => ma.toString());
   // génère une adresse de manière déterministe, par exemple : /ip4/127.0.0.1/tcp/12345/ws/p2p/12D3KooWAJjbRkp8FPF5MKgMU53aUTxWkqvDrs4zc1VMbwRwfsbE
 };
