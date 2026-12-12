@@ -10,14 +10,14 @@
     "node": ">=20"
   },
   "scripts": {
-    "nettoyer": "rimraf dist",
+    "nettoyer": "rimraf dist && rimraf tsconfig.build.tsbuildinfo",
     "compiler": "pnpm versioner && pnpm nettoyer && pnpm tspc -p tsconfig.json",
     "compiler:prod": "pnpm versioner && pnpm nettoyer && pnpm tspc -p tsconfig.build.json",
     "test": "pnpm compiler && pnpm aegir test -t node --cov",
     "test:navig": "pnpm compiler && pnpm aegir test -t browser --cov",
     "formatter": "pnpm prettier --ignore-path .gitignore --write \"**/*.+(js|ts|json)\" && pnpm eslint",
     "versioner": "pnpm genversion  --es6 --semi src/version.ts",
-    "lancer": "pnpm compiler && touch .env && node --env-file=.env dist/src/serveur.js",
+    "lancer": "pnpm compiler:prod && touch .env && node --env-file=.env dist/serveur.js",
     "effacer-pairs": "rimraf .libp2p"
   },
   "watch": {
