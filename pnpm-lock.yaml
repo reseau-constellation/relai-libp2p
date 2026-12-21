@@ -167,7 +167,7 @@ importers:
         version: 10.2.1
       globals:
         specifier: ^17.14.0
-        version: 17.15.0
+        version: 17.15.1
       mocha:
         specifier: ^12.0.3
         version: 12.0.3
@@ -3931,6 +3931,10 @@ packages:
 
   globals@17.15.0:
     resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+    engines: {node: '>=18'}
+
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -10071,7 +10075,7 @@ snapshots:
       proper-lockfile: 4.1.2
       react-native-test-runner: 5.0.0(@babel/core@7.29.13(supports-color@10.2.2))(supports-color@10.2.2)
       read-pkg-up: 11.0.0
-      rimraf: 6.1.5
+      rimraf: 6.1.6
       semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
       semantic-release-monorepo: 8.0.2(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
       semver: 7.8.6
@@ -12331,6 +12335,8 @@ snapshots:
 
   globals@17.15.0: {}
 
+  globals@17.15.1: {}
+
   globalthis@1.0.4:
     dependencies:
       define-properties: 1.2.1
@@ -14250,7 +14256,7 @@ snapshots:
       p-map: 3.0.0
       process-on-spawn: 1.1.0
       resolve-from: 5.0.0
-      rimraf: 6.1.5
+      rimraf: 6.1.6
       signal-exit: 3.0.7
       spawn-wrap: 3.0.0
       test-exclude: 8.0.0
